@@ -82,6 +82,8 @@
   .callout p{margin:0}
   .tip{background:var(--amber-soft);border-radius:8px;padding:12px 16px;margin:12px 0;font-size:15px}
   .tip p{margin:0}
+  .timenote{background:var(--red-soft);border:1.5px solid var(--red);border-radius:8px;
+    padding:10px 14px;margin:10px 0;font-size:15.5px;font-weight:700;color:var(--red);line-height:1.7}
 
   /* 表格 */
   table.tbl{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14.5px;line-height:1.6}
@@ -162,6 +164,11 @@
   .qa-box .oneline p{margin:0;font-size:16.5px;font-weight:700}
   .chain{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
   .chain span{border:1px solid var(--line);background:var(--line-2);border-radius:999px;padding:4px 12px;font-size:13.5px}
+  .limit-box{border:2px solid var(--navy);border-radius:10px;padding:18px 18px 10px;margin:0 0 20px;background:var(--navy-soft)}
+  .limit-box h3{border-left:none;padding-left:0;margin:0 0 10px;font-size:19px;color:var(--navy)}
+  .limit-box h4{margin:14px 0 4px;font-size:16.5px}
+  .limit-box p,.limit-box li{font-size:15.5px}
+  .limit-box .eff{display:inline-block;background:var(--navy);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:1px 9px;vertical-align:2px;margin-left:6px}
 
   footer.page-end{margin-top:26px;font-size:13px;color:var(--muted);text-align:center;line-height:1.8}
   footer.page-end a{color:var(--navy)}
@@ -225,6 +232,7 @@
     <h3>（二）当事人陈述要点（据正式文件）</h3>
     <div class="stmt">
       <p>居民陈述：轰鸣长期在<strong>每晚 21:00 至次日 02:30</strong>出现，地点固定在上述走廊，不是偶发一两晚。居民已经躺下休息，不可能整夜守候盯梢；能确认的是集结和上桥这一段的走向、时间与批次规律（详见第二块办案线索）。</p>
+      <p class="timenote">注：21:00为11月2日提交文件时的表述；据近一个月持续观察，现更正为20:30起，布控与设卡一律按20:30开始。</p>
       <p>居民陈述：多次报警后<strong>未见警车到场</strong>，接警反馈称“将到场查看”，与居民在现场看到的实际情形不符。居民请求调取同期出警记录核对——到没到场，记录一看便知。</p>
       <p>居民陈述：两次接警中出现言行不当——一次接警人员边聊天边应答，只给了一个邮箱地址，之后再无反馈；另一次直接称“你去告吧”。居民请求调取接警录音核查。以上为当事人陈述，是否属实以录音和记录核查为准，本页如实转述、不作定论。</p>
     </div>
@@ -233,6 +241,7 @@
     <p><strong>反复反映，一个月不止十次：</strong>居民近一个月反复报警。仅 2026 年 10 月 26 日至 11 月 1 日这一周、有通话截图可以逐日统计的，联系警方共 <strong>10 次</strong>（110 三次、122 两次、交警中队四次、投诉一次），另拨打揭阳 12345 共 <strong>7 次</strong>。<strong>这 10 次只是一周的统计口径，一个月总数远不止 10 次</strong>，引用时不要把 10 次写成总数。</p>
     <p><strong>不是居民一个人在说：</strong>2026 年 10 月 26 日，一条定位在进贤门城楼、讲北河大桥一带炸街的抖音图文，浏览量 7.4 万、点赞 139、收藏 21、评论 32 条，评论里多位市民印证其他路段同样存在夜间轰鸣。片区老人大多不会上网发声，网上的声音只是能发声的那一部分。</p>
     <p><strong>正式提交：</strong>2026 年 11 月 2 日，居民把主文与 20 页证据汇编正式提交，主送揭阳市公安局交警支队、警务督察支队，抄送广东省公安厅，并同步通过 12389 与驻省厅纪检监察组 12388 渠道反映。正式文件提出两项请求：一是每晚 21:00 至次日 02:30 对该路段巡逻或定点管控，依法查处非法改装、无证“炸街”，处置后向片区老年居民告知结果；二是请督察部门调取 10 月 26 日至 11 月 1 日全部接警记录、单号、录音与出警轨迹，依规处理并书面告知结果。</p>
+    <p class="timenote">注：21:00为11月2日提交文件时的表述；据近一个月持续观察，现更正为20:30起，布控与设卡一律按20:30开始。</p>
 
     <h3>（四）证据要点（正式文件证据目录 1—5）</h3>
     <ol class="ev-list">
@@ -389,6 +398,86 @@
       <figcaption><strong>读图要点：</strong>本图为<strong>示意底图，非测绘成果</strong>，不载具体门牌。<strong>固定线路只有一条且双向通行——要么上去、要么下来</strong>，所以设卡不用全线布警：<strong>卡点 A 守桥南上游端、卡点 B 守桥北下桥端</strong>，两端一合，整条走廊即闭合，正对双向车流。过桥后的四散方向只作静态虚线示意，不代表确定路线。动画批次是居民观察的示意呈现，不冒充精确计数；全图只有 00:01、00:38 两处是真实证据节点。本图为矢量绘制，放大查看不模糊。</figcaption>
     </figure>
 
+    <figure class="diagram hd">
+      <div class="fig-t">路线图（静态版）：天福路口至北河大桥<span class="badge" style="background:var(--navy)">静态版 · 打印转发用</span></div>
+      <svg id="staticMap" viewBox="0 0 1520 1080" role="img" aria-label="静态路线图：与动态图同一内容——唯一固定线路为天福东路与榕华大道十字路口向北直上北河大桥、到桥北端为止，机车沿线静态排布、双向往返；桥北临江南路、岭南明珠方向只作静态虚线示意；设卡点A在桥南上游端、卡点B在桥北下桥端；天福路口北侧东边为榕华园一带居民观察点，西侧揭阳人民医院">
+        <g transform="scale(2)">
+        <rect x="0" y="0" width="760" height="540" fill="var(--card)"/>
+        <rect x="0" y="126" width="760" height="24" fill="var(--line-2)"/>
+        <text x="16" y="143" font-size="12.5" font-weight="700" fill="var(--ink-2)">临江南路（桥北）</text>
+        <rect x="0" y="168" width="760" height="84" fill="var(--river-bg)"/>
+        <text x="16" y="198" font-size="14" font-weight="700" fill="var(--river)">榕江 · 北河</text>
+        <text x="16" y="218" font-size="11.5" fill="var(--river)">横贯东西 · 桥面为轰鸣最集中段</text>
+        <rect x="428" y="0" width="52" height="540" fill="var(--line-2)"/>
+        <line x1="454" y1="0" x2="454" y2="540" stroke="var(--line)" stroke-dasharray="14 10"/>
+        <text x="420" y="24" font-size="12" font-weight="700" fill="var(--ink-2)" text-anchor="end">S234 榕华大道（南北向）</text>
+        <text x="728" y="24" font-size="12" fill="var(--muted)">北 ↑</text>
+        <rect x="423" y="163" width="62" height="94" fill="var(--card)" stroke="var(--navy)" stroke-width="1.5"/>
+        <line x1="436" y1="163" x2="436" y2="257" stroke="var(--line)"/>
+        <line x1="472" y1="163" x2="472" y2="257" stroke="var(--line)"/>
+        <text x="496" y="203" font-size="13.5" font-weight="700">北河大桥</text>
+        <text x="496" y="221" font-size="11.5" fill="var(--muted)">跨榕江 · 桥北接临江南路</text>
+        <rect x="0" y="452" width="760" height="22" fill="var(--line-2)"/>
+        <text x="16" y="468" font-size="12.5" font-weight="700" fill="var(--ink-2)">天福东路（南侧）</text>
+        <rect x="64" y="318" width="220" height="118" fill="var(--red-soft)" stroke="var(--line)"/>
+        <g fill="var(--red)"><rect x="92" y="338" width="8" height="24"/><rect x="84" y="346" width="24" height="8"/></g>
+        <text x="112" y="356" font-size="13.5" font-weight="700">揭阳人民医院</text>
+        <text x="84" y="382" font-size="11.5" fill="var(--muted)">位于走廊西侧 · 与观察点隔路相望</text>
+        <text x="84" y="400" font-size="11.5" fill="var(--muted)">住院病人夜间同样受轰鸣影响</text>
+        <g>
+          <rect x="16" y="26" width="216" height="94" fill="var(--card)" stroke="var(--amber)" stroke-dasharray="5 4"/>
+          <text x="28" y="48" font-size="12.5" font-weight="700" fill="var(--amber)">居民楼体感 · 楼层放大</text>
+          <text x="28" y="70" font-size="11.5">7 楼</text><rect x="62" y="61" width="118" height="10" fill="var(--red)"/><text x="186" y="70" font-size="11.5" font-weight="700">强</text>
+          <text x="28" y="90" font-size="11.5">3 楼</text><rect x="62" y="81" width="74" height="10" fill="#d2691e"/><text x="142" y="90" font-size="11.5" font-weight="700">中</text>
+          <text x="28" y="110" font-size="11.5">1 楼</text><rect x="62" y="101" width="36" height="10" fill="var(--amber)"/><text x="104" y="110" font-size="11.5" font-weight="700">弱</text>
+        </g>
+        <path d="M 640 138 C 668 118, 690 92, 702 62" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="3 7"/>
+        <path d="M 420 138 L 258 138 M 488 138 L 700 138" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="3 7"/>
+        <text x="596" y="42" font-size="12.5" font-weight="700" fill="var(--amber)">四散方向（静态示意）</text>
+        <text x="596" y="60" font-size="11.5" fill="var(--amber)">往岭南明珠一带 · 传闻方向</text>
+        <text x="258" y="130" font-size="11.5" font-weight="700" fill="var(--amber)">四散方向（静态示意）</text>
+        <text x="594" y="158" font-size="11.5" font-weight="700" fill="var(--amber)" text-anchor="middle">四散方向（静态示意）</text>
+        <path d="M 454 463 L 454 163" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="10 6"/>
+        <polygon points="446,306 462,306 454,290" fill="var(--red)"/>
+        <polygon points="446,414 462,414 454,430" fill="var(--red)"/>
+        <text x="420" y="302" font-size="12.5" font-weight="700" fill="var(--red)" text-anchor="end">上去 · 上桥</text>
+        <text x="420" y="426" font-size="12.5" font-weight="700" fill="var(--red)" text-anchor="end">下来 · 返回</text>
+        <rect x="520" y="388" width="24" height="46" fill="var(--navy)"/>
+        <g fill="var(--card)"><rect x="525" y="394" width="5" height="5"/><rect x="534" y="394" width="5" height="5"/><rect x="525" y="404" width="5" height="5"/><rect x="534" y="404" width="5" height="5"/><rect x="525" y="414" width="5" height="5"/><rect x="534" y="414" width="5" height="5"/></g>
+        <circle cx="505" cy="411" r="11" fill="none" stroke="var(--red)" stroke-width="2.5" opacity="0.9"/>
+        <circle cx="505" cy="411" r="6" fill="var(--navy)"/>
+        <text x="556" y="384" font-size="13.5" font-weight="700">榕华大道榕华园一带（梅园附近）</text>
+        <text x="556" y="402" font-size="12" fill="var(--ink-2)">居民观察点 · 大道东侧、桥南</text>
+        <text x="556" y="420" font-size="12" fill="var(--muted)">就在天福路口北侧 · 加油站正对面</text>
+        <text x="556" y="442" font-size="12" font-weight="700" fill="var(--red)">◎ 00:01 / 00:38 录像取证点（住所内）</text>
+        <text x="556" y="497" font-size="11.5" fill="var(--muted)">另一报警点位：人和大道真理中学</text>
+        <text x="556" y="513" font-size="11.5" fill="var(--muted)">对面加油站周边（同一走廊）</text>
+        <g font-size="12" font-weight="700" fill="var(--green)">
+          <rect x="492" y="270" width="128" height="26" fill="var(--green-soft)" stroke="var(--green)"/>
+          <text x="502" y="287">卡点 A · 桥南上游端</text>
+          <rect x="492" y="104" width="128" height="26" fill="var(--green-soft)" stroke="var(--green)"/>
+          <text x="502" y="121">卡点 B · 桥北下桥端</text>
+        </g>
+        <circle cx="454" cy="463" r="11" fill="var(--red)"/>
+        <text x="454" y="468" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">★</text>
+        <text x="430" y="497" font-size="13.5" font-weight="700" fill="var(--red)" text-anchor="end">固定节点：天福路口（红绿灯口）</text>
+        <text x="430" y="515" font-size="12" fill="var(--ink-2)" text-anchor="end">高频固点 · 车队每晚在此集结、直上北河大桥</text>
+        <g>
+          <use href="#motoSym" x="415" y="176" width="78" height="47"/>
+          <use href="#motoSym" x="415" y="252" width="78" height="47"/>
+          <use href="#motoSym" x="415" y="332" width="78" height="47"/>
+          <use href="#motoSym" x="415" y="404" width="78" height="47"/>
+          <g transform="translate(908 0) scale(-1 1)">
+            <use href="#motoSym" x="415" y="214" width="78" height="47"/>
+            <use href="#motoSym" x="415" y="292" width="78" height="47"/>
+            <use href="#motoSym" x="415" y="368" width="78" height="47"/>
+          </g>
+        </g>
+        </g>
+      </svg>
+      <figcaption><strong>静态版说明：</strong>与上方动态图同一张图、同一口径，专为<strong>打印和转发截图</strong>准备：固定线路只有一条——<strong>天福路口（★固定节点）沿榕华大道直上北河大桥、到桥北端为止，双向往返，要么上去、要么下来</strong>，时段 20:30 至次日 02:30；机车图标沿线静态排布，朝向区分上下行。过桥后的临江南路、岭南明珠等方向只作<strong>静态虚线</strong>示意（四散方向）。<strong>卡点 A 守桥南上游端、卡点 B 守桥北下桥端</strong>，两端合拢即闭合整条走廊。本图为示意底图，非测绘成果，不载具体门牌。</figcaption>
+    </figure>
+
 
     <h3>（三）一夜时间线：20:30 → 02:30</h3>
     <figure class="diagram">
@@ -433,11 +522,11 @@
         </ul>
       </div>
       <div class="kcard">
-        <h4>卡点 B · 桥北下桥端（往岭南明珠端）</h4>
+        <h4>卡点 B · 桥北下桥端</h4>
         <ul>
-          <li>堵截下桥返回及往岭南明珠方向窜行的车辆；</li>
+          <li>堵截下桥返回的车辆；</li>
           <li>接收卡点 A 通报，按号牌、车型定向拦截；</li>
-          <li>留意绕行临江南路等周边路段逃逸的，记录绕行路线供复盘。</li>
+          <li>留意桥北周边路段异常绕行，记录绕行情况供复盘。</li>
         </ul>
       </div>
     </div>
@@ -477,6 +566,34 @@
       <p>说白了：证齐全，保的是“车是正经车”；半夜在这条走廊上轰鸣扰民，是“人干了不许干的事”。查的是事，不是车。</p>
 
       <div class="oneline"><p>一句话：证齐车合法，保的是车不被当黑车扣；夜间在这条走廊轰鸣扰民，罚的是行为，限的是时段路段，两条线互不冲突。</p></div>
+    </div>
+
+    <div class="limit-box">
+      <h3>限行依据：条文有出处，外地已施行</h3>
+      <p>对这条走廊实行夜间限行，不需要新立规矩——条文现成，外地已有正式施行的通告可参照。分三层：</p>
+
+      <h4>一、条文依据（两条）</h4>
+      <ul>
+        <li><strong>《生态环境法典》第 578 条：</strong>地方可以划定<strong>高噪声车辆禁止行驶的路段和时间</strong>，并向社会公告。限行划线、公告的权力，法典直接给了。</li>
+        <li><strong>《道路交通安全法》第 39 条：</strong>公安机关交通管理部门可以根据道路和交通流量的具体情况，对机动车采取<strong>疏导、限制通行、禁止通行</strong>等措施。夜间对特定车型、特定路段限行，就走这一条。</li>
+      </ul>
+
+      <h4>二、已发布先例（三地通告均已正式发布）</h4>
+      <ul>
+        <li><strong>嘉兴：</strong>自 <strong>2025 年 5 月 15 日</strong>起，排量 <strong>250 毫升以上</strong>摩托车在<strong>三环以内</strong>区域、<strong>22:00 至次日 06:00</strong> 限行。<span class="eff">已施行</span></li>
+        <li><strong>晋江：</strong>自 <strong>2026 年 12 月 1 日</strong>起，排量 <strong>250 毫升（含）以上</strong>摩托车限行。<span class="eff">已施行</span></li>
+        <li><strong>赣州章贡区：</strong>自 <strong>2026 年 12 月 5 日</strong>起，排量 <strong>250CC 以上</strong>摩托车限行，通告已经正式发布、即将施行。<span class="eff">通告已发布 · 12月5日起施行</span></li>
+      </ul>
+      <p>三地划的都是同一条线——<strong>250 毫升</strong>，管的都是夜间通行。揭阳照此办理，是有成例可循的常规做法，不是首创、不是加码。</p>
+
+      <h4>三、本地通告要写清的四要素</h4>
+      <ol>
+        <li><strong>禁行路段：</strong>写明起止点与范围（如榕华大道天福路口至北河大桥桥北端一线），不写含糊的“城区部分道路”。</li>
+        <li><strong>禁行时段：</strong>写明起止钟点（如 20:30 至次日 02:30，与本案车流规律对齐），让守卡和被限的都清楚。</li>
+        <li><strong>适用对象：</strong>以车型和排量界定（如排量 250 毫升以上摩托车），排量<strong>以登记证书上的实际排量为准</strong>，现场不靠目测、不靠标称。</li>
+        <li><strong>公告程序与豁免：</strong>通告须经正式程序向社会公告后施行；执行公务的军警车辆、抢险救护等应急车辆豁免，通告里一并写明。</li>
+      </ol>
+      <p>以上先例的时段、范围只作参照；本地通告的<strong>具体路段、时段与数值，以有权机关正式发布的通告为准</strong>。</p>
     </div>
 
     <h3>（一）三条定义（简明版）</h3>
