@@ -264,11 +264,11 @@
     </ul>
 
     <h3>（二）动态地图：车队一夜怎么走</h3>
-    <p>下图按真实地理关系绘制。<strong>确定下来的固定线路只有一条</strong>：从天福东路与榕华大道交汇的十字路口（红绿灯口，榕华园一带，图上标「固定节点」）出发，沿榕华大道向北直上北河大桥——车流双向往返，<strong>要么上去、要么下来</strong>，时段 20:30 至次日 02:30。点<strong>「播放一夜」</strong>或拖动时间轴，机车沿这一条线双向行进；<strong>「常态场 / 后移场」</strong>两个按钮可切换两种状态；走到 00:01、00:38 时，观察点亮起红圈——那是真实录像取证的位置。过桥后往临江南路、岭南明珠等方向，图上只作<strong>静态虚线</strong>示意（四散方向），不做动画。</p>
+    <p>下图按真实地理关系绘制。<strong>确定下来的固定线路只有一条</strong>：从天福东路与榕华大道交汇的十字路口（红绿灯口，榕华园一带，图上标「固定节点」）出发，沿榕华大道向北直上北河大桥、到桥北端为止——车流双向往返，<strong>要么上去、要么下来</strong>，时段 20:30 至次日 02:30。点<strong>「播放一夜」</strong>或拖动时间轴，机车沿这一条线双向行进；<strong>「常态场 / 后移场」</strong>两个按钮可切换两种状态；走到 00:01、00:38 时，观察点亮起红圈——那是真实录像取证的位置。过桥后往临江南路、岭南明珠等方向，图上只作<strong>静态虚线</strong>示意（四散方向），不做动画。</p>
 
     <figure class="diagram hd">
       <div class="fig-t">动态行踪地图（高清）<span class="badge">示意底图 · 可播放</span></div>
-      <svg id="animMap" viewBox="0 0 1520 1080" role="img" aria-label="示意底图：榕江横贯，榕华大道南北向跨榕江大桥；唯一固定线路为天福东路与榕华大道十字路口向北直上北河大桥，机车沿线双向往返；桥北临江南路、岭南明珠方向只作静态虚线示意；桥南东侧为榕华园一带居民观察点，西侧揭阳人民医院">
+      <svg id="animMap" viewBox="0 0 1520 1080" role="img" aria-label="示意底图：榕江北河横贯，榕华大道南北向跨北河大桥；唯一固定线路为天福东路与榕华大道十字路口向北直上北河大桥、到桥北端为止，机车沿线双向往返，要么上去要么下来；桥北临江南路、岭南明珠方向只作静态虚线示意；天福路口北侧东边为榕华园一带居民观察点，西侧揭阳人民医院">
         <defs>
           <symbol id="motoSym" viewBox="0 0 120 72">
             <g fill="var(--red)">
@@ -287,7 +287,7 @@
         <rect x="0" y="126" width="760" height="24" fill="var(--line-2)"/>
         <text x="16" y="143" font-size="12.5" font-weight="700" fill="var(--ink-2)">临江南路（桥北）</text>
         <rect x="0" y="168" width="760" height="84" fill="var(--river-bg)"/>
-        <text x="16" y="198" font-size="14" font-weight="700" fill="var(--river)">榕 江</text>
+        <text x="16" y="198" font-size="14" font-weight="700" fill="var(--river)">榕江 · 北河</text>
         <text x="16" y="218" font-size="11.5" fill="var(--river)">横贯东西 · 桥面为轰鸣最集中段</text>
         <rect x="428" y="0" width="52" height="540" fill="var(--line-2)"/>
         <line x1="454" y1="0" x2="454" y2="540" stroke="var(--line)" stroke-dasharray="14 10"/>
@@ -296,7 +296,7 @@
         <rect x="423" y="163" width="62" height="94" fill="var(--card)" stroke="var(--navy)" stroke-width="1.5"/>
         <line x1="436" y1="163" x2="436" y2="257" stroke="var(--line)"/>
         <line x1="472" y1="163" x2="472" y2="257" stroke="var(--line)"/>
-        <text x="496" y="203" font-size="13.5" font-weight="700">榕江大桥</text>
+        <text x="496" y="203" font-size="13.5" font-weight="700">北河大桥</text>
         <text x="496" y="221" font-size="11.5" fill="var(--muted)">跨榕江 · 桥北接临江南路</text>
         <rect x="0" y="452" width="760" height="22" fill="var(--line-2)"/>
         <text x="16" y="468" font-size="12.5" font-weight="700" fill="var(--ink-2)">天福东路（南侧）</text>
@@ -312,32 +312,37 @@
           <text x="28" y="90" font-size="11.5">3 楼</text><rect x="62" y="81" width="74" height="10" fill="#d2691e"/><text x="142" y="90" font-size="11.5" font-weight="700">中</text>
           <text x="28" y="110" font-size="11.5">1 楼</text><rect x="62" y="101" width="36" height="10" fill="var(--amber)"/><text x="104" y="110" font-size="11.5" font-weight="700">弱</text>
         </g>
-        <path d="M 612 138 C 656 122, 688 98, 704 64" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="3 7"/>
-        <path d="M 454 138 L 150 138 M 454 138 L 700 138" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="3 7"/>
+        <path d="M 640 138 C 668 118, 690 92, 702 62" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="3 7"/>
+        <path d="M 420 138 L 258 138 M 488 138 L 700 138" fill="none" stroke="var(--amber)" stroke-width="3" stroke-dasharray="3 7"/>
         <text x="596" y="42" font-size="12.5" font-weight="700" fill="var(--amber)">四散方向（静态示意）</text>
         <text x="596" y="60" font-size="11.5" fill="var(--amber)">往岭南明珠一带 · 传闻方向</text>
-        <text x="472" y="130" font-size="11.5" font-weight="700" fill="var(--amber)">四散方向（静态示意）</text>
-        <path id="animRoute" d="M 454 463 L 454 138" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="10 6"/>
-        <rect x="520" y="322" width="24" height="46" fill="var(--navy)"/>
-        <g fill="var(--card)"><rect x="525" y="328" width="5" height="5"/><rect x="534" y="328" width="5" height="5"/><rect x="525" y="338" width="5" height="5"/><rect x="534" y="338" width="5" height="5"/><rect x="525" y="348" width="5" height="5"/><rect x="534" y="348" width="5" height="5"/></g>
-        <circle id="evPin" cx="505" cy="345" r="11" fill="none" stroke="var(--red)" stroke-width="2.5" opacity="0"/>
-        <circle cx="505" cy="345" r="6" fill="var(--navy)"/>
-        <text x="556" y="334" font-size="13.5" font-weight="700">榕华大道榕华园一带（梅园附近）</text>
-        <text x="556" y="352" font-size="12" fill="var(--ink-2)">居民观察点 · 大道东侧、桥南</text>
-        <text x="556" y="370" font-size="12" fill="var(--muted)">紧邻南侧天福路口 · 加油站正对面</text>
-        <text x="556" y="392" font-size="12" font-weight="700" fill="var(--red)">◎ 00:01 / 00:38 录像取证点（住所内）</text>
-        <text x="556" y="412" font-size="11.5" fill="var(--muted)">另一报警点位：人和大道真理中学</text>
-        <text x="556" y="428" font-size="11.5" fill="var(--muted)">对面加油站周边（同一走廊）</text>
+        <text x="258" y="130" font-size="11.5" font-weight="700" fill="var(--amber)">四散方向（静态示意）</text>
+        <text x="594" y="158" font-size="11.5" font-weight="700" fill="var(--amber)" text-anchor="middle">四散方向（静态示意）</text>
+        <path id="animRoute" d="M 454 463 L 454 163" fill="none" stroke="var(--red)" stroke-width="4" stroke-dasharray="10 6"/>
+        <polygon points="446,306 462,306 454,290" fill="var(--red)"/>
+        <polygon points="446,414 462,414 454,430" fill="var(--red)"/>
+        <text x="420" y="302" font-size="12.5" font-weight="700" fill="var(--red)" text-anchor="end">上去 · 上桥</text>
+        <text x="420" y="426" font-size="12.5" font-weight="700" fill="var(--red)" text-anchor="end">下来 · 返回</text>
+        <rect x="520" y="388" width="24" height="46" fill="var(--navy)"/>
+        <g fill="var(--card)"><rect x="525" y="394" width="5" height="5"/><rect x="534" y="394" width="5" height="5"/><rect x="525" y="404" width="5" height="5"/><rect x="534" y="404" width="5" height="5"/><rect x="525" y="414" width="5" height="5"/><rect x="534" y="414" width="5" height="5"/></g>
+        <circle id="evPin" cx="505" cy="411" r="11" fill="none" stroke="var(--red)" stroke-width="2.5" opacity="0"/>
+        <circle cx="505" cy="411" r="6" fill="var(--navy)"/>
+        <text x="556" y="384" font-size="13.5" font-weight="700">榕华大道榕华园一带（梅园附近）</text>
+        <text x="556" y="402" font-size="12" fill="var(--ink-2)">居民观察点 · 大道东侧、桥南</text>
+        <text x="556" y="420" font-size="12" fill="var(--muted)">就在天福路口北侧 · 加油站正对面</text>
+        <text x="556" y="442" font-size="12" font-weight="700" fill="var(--red)">◎ 00:01 / 00:38 录像取证点（住所内）</text>
+        <text x="556" y="497" font-size="11.5" fill="var(--muted)">另一报警点位：人和大道真理中学</text>
+        <text x="556" y="513" font-size="11.5" fill="var(--muted)">对面加油站周边（同一走廊）</text>
         <g font-size="12" font-weight="700" fill="var(--green)">
-          <rect x="330" y="275" width="128" height="26" fill="var(--green-soft)" stroke="var(--green)"/>
-          <text x="340" y="292">卡点 A · 桥南上游端</text>
-          <rect x="300" y="102" width="128" height="26" fill="var(--green-soft)" stroke="var(--green)"/>
-          <text x="310" y="119">卡点 B · 桥北下桥端</text>
+          <rect x="492" y="270" width="128" height="26" fill="var(--green-soft)" stroke="var(--green)"/>
+          <text x="502" y="287">卡点 A · 桥南上游端</text>
+          <rect x="492" y="104" width="128" height="26" fill="var(--green-soft)" stroke="var(--green)"/>
+          <text x="502" y="121">卡点 B · 桥北下桥端</text>
         </g>
         <circle cx="454" cy="463" r="11" fill="var(--red)"/>
         <text x="454" y="468" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">★</text>
-        <text x="478" y="458" font-size="13.5" font-weight="700" fill="var(--red)">固定节点：天福路口（红绿灯口）</text>
-        <text x="478" y="476" font-size="12" fill="var(--ink-2)">高频固点 · 车队每晚在此集结、直上北河大桥</text>
+        <text x="430" y="497" font-size="13.5" font-weight="700" fill="var(--red)" text-anchor="end">固定节点：天福路口（红绿灯口）</text>
+        <text x="430" y="515" font-size="12" fill="var(--ink-2)" text-anchor="end">高频固点 · 车队每晚在此集结、直上北河大桥</text>
         <g id="motoLayer"></g>
               </g>
       </svg>
