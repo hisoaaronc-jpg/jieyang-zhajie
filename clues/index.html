@@ -146,6 +146,20 @@
     padding:1px 8px;margin-right:8px;vertical-align:2px}
   .law-item p{font-size:15px;margin-bottom:6px}
   .law-item p:last-child{margin-bottom:0}
+  .case-item{border:1px solid var(--line);border-left:5px solid var(--green);border-radius:8px;padding:14px 16px;margin-bottom:12px}
+  .case-item h4{margin:0 0 6px;font-size:16.5px;line-height:1.5}
+  .case-item h4 .city{display:inline-block;background:var(--navy);color:#fff;border-radius:4px;font-size:12.5px;padding:1px 8px;margin-right:8px;vertical-align:2px}
+  .case-item p{font-size:15px;margin-bottom:6px}
+  .case-item p:last-child{margin-bottom:0}
+  .verdict{display:inline-block;background:var(--green);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:1px 9px;vertical-align:2px;margin-left:6px}
+  .verdict.crim{background:var(--red)}
+  .src{font-size:13px;color:var(--muted)}
+  .qa-box{border:2px solid var(--red);border-radius:10px;padding:18px 18px 10px;margin:6px 0 20px;background:var(--red-soft)}
+  .qa-box h3{border-left:none;padding-left:0;margin:0 0 10px;font-size:19px;color:var(--red)}
+  .qa-box h4{margin:14px 0 4px;font-size:16.5px}
+  .qa-box p{font-size:15.5px}
+  .qa-box .oneline{background:var(--card);border-radius:8px;padding:12px 14px;margin:12px 0 8px}
+  .qa-box .oneline p{margin:0;font-size:16.5px;font-weight:700}
   .chain{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
   .chain span{border:1px solid var(--line);background:var(--line-2);border-radius:999px;padding:4px 12px;font-size:13.5px}
 
@@ -183,7 +197,7 @@
     <h1>揭阳炸街办案线索（精简版）</h1>
     <p class="sub">榕华大道榕华园一带 — 北河大桥走廊 · 夜间摩托车“炸街”扰民</p>
     <div class="topnote">
-      <b>本页说明：</b>这是给一线办案人员看的<b>重点版</b>，只留三块——事情简况、办案线索、法律法规参考（只讲怎么定义、怎么定性）。
+      <b>本页说明：</b>这是给一线办案人员看的<b>重点版</b>，只留三块——事情简况、办案线索、法律法规参考（怎么定义、怎么定性，再加已经判了、已经罚了的近处案例作支撑）。
       完整版（事实证据、外地做法、报送材料等全套内容）在另一页：
       <a href="https://hisoaaronc-jpg.github.io/jieyang-zhajie/solution/" target="_blank" rel="noopener">揭阳炸街问题与解决方案（完整版）</a>。
       本页不载居民姓名、电话、身份证号与具体门牌，只写“榕华大道榕华园一带”。
@@ -444,36 +458,89 @@
   <!-- ============ 第三块：法律法规参考 ============ -->
   <section class="blk" id="s3">
     <span class="blk-tag green">第三块</span>
-    <h2 class="blk-title">三、法律法规参考（只讲怎么定义、怎么定性）</h2>
-    <p class="blk-note">不堆法条，只回答四个问题：什么算违法改装、轰鸣怎么定性、“大排量”怎么界定、夜间限行凭什么划。最后附一张最常用的处罚速查表。</p>
+    <h2 class="blk-title">三、法律法规参考（定义、定性与已判案例）</h2>
+    <p class="blk-note">先回答办案时最常被问倒的一句——“车是合法的、证也齐全，凭什么限、凭什么罚？”再讲清三条定义：什么算违法改装、轰鸣怎么定性、“大排量”怎么界定。然后看已经判了、已经罚了的案例——只收有官方通报或法院指导案例可查的，近处优先：揭阳本地的排第一，广东、周边次之，全国性的只留最高人民法院指导案例这一件作刑事上限。最后附一张最常用的处罚速查表。</p>
+
+    <div class="qa-box">
+      <h3>车是合法的、证也齐全，为什么还能限、还能罚？</h3>
+      <p>这是现场最容易被问住的一句。其实道理很直白：<strong>限行管的是路段和时段，罚款罚的是行为——两样都不冲着“车合不合法”去。</strong>分三层说清：</p>
+
+      <h4>一、限行管的是路段和时段，不管车合不合法</h4>
+      <p>依据有两条：<strong>《生态环境法典》第 578 条</strong>——可以划定高噪声车辆禁止行驶的路段和时间，向社会公告；<strong>《道路交通安全法》第 39 条</strong>——交通管理部门可以根据道路和交通流量情况，采取交通管制措施。打个比方就明白：<strong>货车证件再齐全，市区照样限行；小汽车再合法，照样有单双号、照样有禁行区。</strong>车合法，从来不等于哪儿都能走、几点都能走。限行通告一旦公告，闯进禁行路段、禁行时段，就是<strong>违反禁令标志</strong>，依《道路交通安全法》第 90 条罚款，并记 1 分——罚的是“闯”，不是车。</p>
+
+      <h4>二、罚款罚的是行为，不是车</h4>
+      <p>车辆合法、证件齐全，只能说明一件事：<strong>不能按无证、拼装、报废那一套去扣车。</strong>但它不等于夜间轰鸣、成群疾驶、故意拉高转速这些<strong>行为</strong>不能罚：</p>
+      <ul>
+        <li><strong>轰鸣疾驶：</strong>驾驶拆除或损毁消声器、加装排气管的改装车轰鸣、疾驶，《生态环境法典》第 576 条明文禁止，第 1187 条可<strong>警告并处 200 元以上 2000 元以下罚款，可以暂扣驾驶证</strong>；认定看的是有没有干扰他人正常生活，<strong>不以分贝为唯一标准</strong>——深夜居民区成排轰鸣、把人反复惊醒，就是干扰。</li>
+        <li><strong>超速、追逐竞驶：</strong>另有《道路交通安全法》处理；成群追逐、情节恶劣的，往上还有《治安管理处罚法》和《刑法》的危险驾驶罪（见后面指导案例 32 号）。</li>
+      </ul>
+      <p>说白了：证齐全，保的是“车是正经车”；半夜在这条走廊上轰鸣扰民，是“人干了不许干的事”。查的是事，不是车。</p>
+
+      <div class="oneline"><p>一句话：证齐车合法，保的是车不被当黑车扣；夜间在这条走廊轰鸣扰民，罚的是行为，限的是时段路段，两条线互不冲突。</p></div>
+    </div>
+
+    <h3>（一）三条定义（简明版）</h3>
 
     <div class="law-item">
       <h4><span class="no">定义 1</span>什么叫违法改装</h4>
-      <p><strong>《道路交通安全法》第 16 条：</strong>任何单位和个人不得拼装机动车，不得擅自改变机动车已登记的结构、构造或者特征。拆消声器、换排气管、改车身，都算“擅自改变已登记的结构、构造、特征”。</p>
-      <p><strong>《机动车登记规定》第 79 条：</strong>擅自改变机动车外形和已登记技术参数的，<strong>警告或 500 元以下罚款，并责令恢复原状</strong>。认定不难：拿车辆登记的样子和现场的车一比对，排气、消声器对不上，就是改装。</p>
+      <p><strong>《道路交通安全法》第 16 条：</strong>不得拼装机动车，不得擅自改变机动车已登记的结构、构造或者特征——拆消声器、换排气管、改车身都算。<strong>《机动车登记规定》第 79 条：</strong>擅自改变外形和已登记技术参数的，<strong>警告或 500 元以下罚款，并责令恢复原状</strong>。认定不难：拿登记的样子和现场的车一比对，排气、消声器对不上，就是改装。</p>
     </div>
 
     <div class="law-item">
       <h4><span class="no">定义 2</span>炸街轰鸣怎么定性</h4>
-      <p><strong>《生态环境法典》第 576 条（禁令）：</strong>禁止驾驶<strong>拆除或损坏消声器、加装排气管</strong>等擅自改装的机动车，以<strong>轰鸣、疾驶</strong>等方式造成噪声污染。也就是说，法律管的不是“声音大”本身，而是“改装车 + 轰鸣疾驶”这个行为。</p>
-      <p><strong>第 1187 条（罚则）：</strong>违反第 576 条的，给予<strong>警告，处 200 元以上 2000 元以下罚款，可以暂扣机动车驾驶证</strong>（条文未写明暂扣期限）。认定<strong>不以分贝为唯一标准</strong>——重点看是否实际干扰他人正常生活；深夜居民区成排轰鸣、居民反复被惊醒，就是干扰正常生活。</p>
+      <p><strong>《生态环境法典》第 576 条（禁令）：</strong>禁止驾驶<strong>拆除或损坏消声器、加装排气管</strong>等擅自改装的机动车，以<strong>轰鸣、疾驶</strong>等方式造成噪声污染——法律管的不是“声音大”本身，而是“改装车 + 轰鸣疾驶”这个行为。<strong>第 1187 条（罚则）：</strong>警告，处 <strong>200 元以上 2000 元以下罚款，可以暂扣机动车驾驶证</strong>。认定<strong>不以分贝为唯一标准</strong>，重点看是否实际干扰他人正常生活；深夜居民区成排轰鸣、居民反复被惊醒，就是干扰正常生活。</p>
     </div>
 
     <div class="law-item">
       <h4><span class="no">定义 3</span>“大排量”怎么界定——250 毫升的来历</h4>
-      <p><strong>先说清：法律里没有“大排量”的定义</strong>，不能写成“法律规定 250 以上就是大排量”。250 毫升这条线，是三个现成口径凑成的依据链：</p>
+      <p><strong>先说清：法律里没有“大排量”的定义。</strong>250 毫升这条线，是现成口径凑成的依据链：</p>
       <div class="chain">
         <span>消费税：以 250 毫升分档计税</span>
         <span>中汽协统计：250 毫升以上计为大排量</span>
-        <span>嘉兴、赣州、晋江三地限行通告：均以 250 毫升为线</span>
+        <span>多地限行通告：以 250 毫升为线划定</span>
       </div>
-      <p>各地是结合本地情况自设门槛（也有城市用 400 毫升）。现场认定排量<strong>以登记证书上的实际排量为准</strong>——市售标称“250”的车型，实际排量多为 248、249 毫升。设卡时不必纠缠排量：先按<strong>改装特征（拆损消声器、加装排气管、声浪异常）＋行为特征（轰鸣疾驶、成群通过）</strong>拦截查验，排量只作台账分类用。</p>
+      <p>现场认定排量<strong>以登记证书上的实际排量为准</strong>（市售标称“250”的车型，实际多为 248、249 毫升）。设卡时不必纠缠排量：先按<strong>改装特征（拆损消声器、加装排气管、声浪异常）＋行为特征（轰鸣疾驶、成群通过）</strong>拦截查验，排量只作台账分类用。</p>
     </div>
 
-    <div class="law-item">
-      <h4><span class="no">定义 4</span>夜间限行的依据（只列出处）</h4>
-      <p>出处两条：<strong>《生态环境法典》第 578 条</strong>；<strong>《道路交通安全法》第 39 条</strong>。依上述规定划定路段与时段、向社会公告后设置标志，车辆违反禁令标志通行的，按速查表处理。本页只列条文出处，具体划定以有权机关正式发布的通告为准。</p>
+    <h3>（二）已判案例（近处优先，只收已判、已处罚的）</h3>
+    <p>下面五件，都是<strong>已经作出处理、可以查证</strong>的：本地同类行为判到什么程度、罚到什么程度，照着就有参照。没有处罚决定或判决可查的，不收进来。</p>
+
+    <div class="case-item">
+      <h4><span class="city">揭阳 · 本地</span>榕城区西湖公园一带飙车炸街案（2024 年）<span class="verdict crim">已处理 · 刑事拘留</span></h4>
+      <p><strong>行为：</strong>在榕城区西湖公园一带飙车“炸街”，与本案同一城区、同类行为。</p>
+      <p><strong>处理结果：</strong><strong>9 人被刑事拘留</strong>。这是揭阳本地已经落地的处理先例——同区同类行为，处理可以直接升到刑事层面，不是只能罚款了事。</p>
+      <p class="src">来源等级：广东省公安厅公布的典型案例（官方通报）。</p>
     </div>
+
+    <div class="case-item">
+      <h4><span class="city">广东 · 东莞</span>摩托车翘头炫技案<span class="verdict">已处罚 · 行政拘留</span></h4>
+      <p><strong>行为：</strong>驾驶摩托车在公共道路翘头炫技，炫技式危险驾驶。</p>
+      <p><strong>处理结果：</strong><strong>行政拘留</strong>。同在广东，炫技类行为不止罚款记分，可以直接拘留。</p>
+      <p class="src">来源等级：公安机关官方通报。</p>
+    </div>
+
+    <div class="case-item">
+      <h4><span class="city">广西 · 柳州</span>改装轰鸣处罚首案（2026 年 8 月处罚决定）<span class="verdict">已处罚 · 罚款＋恢复原状</span></h4>
+      <p><strong>行为：</strong>驾驶擅自改装的机动车轰鸣扰民，与本案“改装车 + 轰鸣疾驶”的定性完全对应。</p>
+      <p><strong>处理结果：</strong><strong>罚款 1600 元，并责令恢复原状</strong>。这是新罚则落地后的首案参照：改装轰鸣可以罚到四位数，车还要改回去。</p>
+      <p class="src">来源等级：公安机关官方通报（处罚决定已作出）。</p>
+    </div>
+
+    <div class="case-item">
+      <h4><span class="city">浙江 · 义乌</span>改装轰鸣案（2026 年 8 月）<span class="verdict">已处罚 · 罚款＋暂扣驾驶证</span></h4>
+      <p><strong>行为：</strong>驾驶改装机动车轰鸣扰民。</p>
+      <p><strong>处理结果：</strong><strong>罚款 1500 元，并暂扣机动车驾驶证 6 个月</strong>。罚款之外再扣证半年，对靠车出行的行为人是实打实的约束。</p>
+      <p class="src">来源等级：公安机关官方通报（处罚已执行）。</p>
+    </div>
+
+    <div class="case-item">
+      <h4><span class="city">全国 · 最高法</span>指导案例 32 号：改装大排量摩托车追逐竞驶案<span class="verdict crim">已判 · 拘役＋罚金</span></h4>
+      <p><strong>行为：</strong>驾驶改装的大排量摩托车在道路上追逐竞驶——与本案成群疾驶、相互追逐的形态对应。</p>
+      <p><strong>处理结果：</strong><strong>判处拘役，并处罚金</strong>，以危险驾驶罪定罪。这是这类行为的刑事上限参照：成群追逐竞驶一旦达到情节恶劣，不再是行政处罚，直接入刑。</p>
+      <p class="src">来源等级：最高人民法院指导案例（指导案例 32 号），各级法院审判类似案件应当参照。</p>
+    </div>
+
+    <p class="tip" style="margin-top:4px"><strong>这五件怎么用：</strong>定性看定义 1、2；处理幅度看案例——本地揭阳已有刑拘先例，省内有行政拘留，改装轰鸣有 1500—1600 元罚款加恢复原状、暂扣驾驶证的现成尺度，成群追逐竞驶有指导案例指明入刑。本案事实（改装特征、成排轰鸣、深夜居民区、反复持续近一个月）逐项对得上，处理时不必从轻参照外地低线。</p>
 
     <h3>处罚速查简表（只留最常用的）</h3>
     <table class="tbl">
